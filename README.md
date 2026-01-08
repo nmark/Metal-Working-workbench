@@ -2,9 +2,6 @@
 
 A professional FreeCAD workbench for designing metal frame structures with parametric features for extrusion, joints, and alignment.
 
-![Workbench Logo](./docs/screenshots/workbench_logo.png)
-<!-- TODO: Add workbench logo screenshot -->
-
 ## Features
 
 ### 🔧 Core Tools
@@ -88,14 +85,7 @@ Automatically align a frame face to a target plane by calculating required offse
 
 ## Installation
 
-### Method 1: FreeCAD Addon Manager (Recommended)
-1. Open FreeCAD
-2. Go to **Tools → Addon Manager**
-3. Search for "MetalWorking"
-4. Click **Install**
-5. Restart FreeCAD
-
-### Method 2: Manual Installation
+### Method 1: Manual Installation
 1. Download or clone this repository
 2. Copy the `freecad/metal_working` folder to your FreeCAD `Mod` directory:
    - **Windows**: `C:\Users\<username>\AppData\Roaming\FreeCAD\Mod\`
