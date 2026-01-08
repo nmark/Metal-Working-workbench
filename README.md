@@ -195,7 +195,7 @@ This workbench is not released under any license.
 
 ## Changelog
 
-### Version 1.0.0 (Current)
+### Version 0.1.0 (Current)
 - ✅ Extrude Sketch with 9-point alignment
 - ✅ Miter Cut with gap control
 - ✅ Trim/Extend to faces
