@@ -1,0 +1,27 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#5DADE2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2874A6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="yellowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F9E79F;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F4D03F;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 3D Beam - Main face -->
+  <path d="M 8 18 L 56 18 L 56 38 L 8 38 Z" fill="url(#blueGrad)" stroke="#1A5276" stroke-width="2"/>
+  
+  <!-- 3D Beam - Top face (depth) -->
+  <path d="M 8 18 L 14 12 L 62 12 L 56 18 Z" fill="url(#yellowGrad)" stroke="#9A7D0A" stroke-width="2"/>
+  
+  <!-- 3D Beam - Side face (depth) -->
+  <path d="M 56 18 L 62 12 L 62 32 L 56 38 Z" fill="#2874A6" stroke="#1A5276" stroke-width="2"/>
+  
+  <!-- Profile cross-section indicator -->
+  <rect x="20" y="22" width="24" height="12" fill="#F4D03F" opacity="0.4" stroke="#9A7D0A" stroke-width="1.5"/>
+  
+  <!-- Center line -->
+  <line x1="8" y1="28" x2="56" y2="28" stroke="#F9E79F" stroke-width="1.5" stroke-dasharray="3,2"/>
+</svg>

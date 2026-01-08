@@ -1,0 +1,33 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="blueGradLogo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#5DADE2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2874A6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="yellowGradLogo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F9E79F;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F4D03F;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Outer frame - main -->
+  <rect x="6" y="6" width="48" height="48" rx="4" fill="none" stroke="#1A5276" stroke-width="4"/>
+  
+  <!-- Outer frame - 3D depth top -->
+  <path d="M 6 6 L 10 2 L 58 2 L 54 6 Z" fill="url(#yellowGradLogo)" stroke="#9A7D0A" stroke-width="2"/>
+  
+  <!-- Outer frame - 3D depth right -->
+  <path d="M 54 6 L 58 2 L 58 50 L 54 54 Z" fill="url(#blueGradLogo)" stroke="#1A5276" stroke-width="2"/>
+  
+  <!-- M shape (blue) -->
+  <path d="M 14 44 L 14 18 L 22 28 L 30 18 L 30 44" fill="none" stroke="url(#blueGradLogo)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- W shape (yellow) -->
+  <path d="M 34 18 L 38 44 L 42 26 L 46 44" fill="none" stroke="url(#yellowGradLogo)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Corner accents (3D bolts/joints) -->
+  <circle cx="6" cy="6" r="3" fill="#F4D03F" stroke="#9A7D0A" stroke-width="1.5"/>
+  <circle cx="54" cy="6" r="3" fill="#F4D03F" stroke="#9A7D0A" stroke-width="1.5"/>
+  <circle cx="6" cy="54" r="3" fill="#5DADE2" stroke="#1A5276" stroke-width="1.5"/>
+  <circle cx="54" cy="54" r="3" fill="#5DADE2" stroke="#1A5276" stroke-width="1.5"/>
+</svg>

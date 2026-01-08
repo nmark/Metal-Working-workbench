@@ -1,0 +1,30 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="blueGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#5DADE2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2874A6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="yellowGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F9E79F;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F4D03F;stop-opacity:1" />
+    </linearGradient>
+    <marker id="arrowYellow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L0,10 L10,5 z" fill="#F4D03F" stroke="#9A7D0A" stroke-width="1"/>
+    </marker>
+  </defs>
+  
+  <!-- Beam - main face -->
+  <path d="M 6 22 L 36 22 L 36 38 L 6 38 Z" fill="url(#blueGrad3)" stroke="#1A5276" stroke-width="2"/>
+  <!-- Beam - top -->
+  <path d="M 6 22 L 10 18 L 40 18 L 36 22 Z" fill="url(#yellowGrad3)" stroke="#9A7D0A" stroke-width="2"/>
+  <!-- Beam - side -->
+  <path d="M 36 22 L 40 18 L 40 34 L 36 38 Z" fill="#2874A6" stroke="#1A5276" stroke-width="2"/>
+  
+  <!-- Target plane (3D) -->
+  <path d="M 52 8 L 52 52 L 56 48 L 56 4 Z" fill="url(#yellowGrad3)" stroke="#9A7D0A" stroke-width="2"/>
+  <rect x="52" y="8" width="4" height="44" fill="#5DADE2" opacity="0.3"/>
+  
+  <!-- Extension arrow -->
+  <path d="M 40 30 L 52 30" stroke="#F4D03F" stroke-width="4" marker-end="url(#arrowYellow)"/>
+  <path d="M 40 30 L 52 30" stroke="#F9E79F" stroke-width="2"/>
+</svg>
